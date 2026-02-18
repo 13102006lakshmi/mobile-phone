@@ -1,0 +1,44 @@
+import turtle
+
+screen = turtle.Screen()
+screen.title("Mobile Phone Image")
+
+phone = turtle.Turtle()
+phone.speed(3)
+phone.color("black", "lightgray")
+
+# Draw phone body
+phone.begin_fill()
+phone.forward(150)
+phone.left(90)
+phone.forward(300)
+phone.left(90)
+phone.forward(150)
+phone.left(90)
+phone.forward(300)
+phone.end_fill()
+
+# Screen
+phone.penup()
+phone.goto(15, 20)
+phone.pendown()
+phone.color("black", "white")
+phone.begin_fill()
+phone.forward(120)
+phone.left(90)
+phone.forward(220)
+phone.left(90)
+phone.forward(120)
+phone.left(90)
+phone.forward(220)
+phone.end_fill()
+
+# Home button
+phone.penup()
+phone.goto(75, -10)
+phone.pendown()
+phone.color("black")
+phone.circle(8)
+
+phone.hideturtle()
+screen.mainloop()
